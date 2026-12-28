@@ -24,6 +24,7 @@ This repository contains my Python practice programs and baseline assessment for
 - Google Colab
 - Git
 - GitHub
+- Jupyter notebook
 
 ## Learning Outcome
 I learned basic Python programming concepts and practiced solving problems using conditions and loops.
